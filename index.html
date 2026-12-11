@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #222;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .hero {
+            background: #243b60;
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        section {
+            padding: 45px 10%;
+        }
+
+        h2 {
+            color: #14213d;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        footer {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2 style="color:white;">My Portfolio</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Mahnoor Shahbaz Hashmi</h1>
+    <p>Electrical Engineering Student</p>
+    <p>Welcome to my personal portfolio website.</p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>I am an Electrical Engineering student at IST.
+        I am interested in technology, computers and learning
+        new technical skills. My goal is to improve my knowledge
+        and gain practical experience.</p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Educational Background</h2>
+    <div class="card">
+        <h3>BS Electrical Engineering</h3>
+        <p>Institute of Space Technology (IST)</p>
+        <p>Currently Studying</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills and Interests</h2>
+    <div class="card">
+        <p>HTML and CSS</p>
+        <p>Microsoft Office</p>
+        <p>Computer Skills</p>
+        <p>Technology and Electronics</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects and Achievements</h2>
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>Created a personal website using HTML and CSS.</p>
+    </div>
+    <div class="card">
+        <h3>ICT Assignments</h3>
+        <p>Completed academic tasks related to ICT and computing.</p>
+    </div>
+</section>
+
+<section id="workshops">
+    <h2>Workshops Attended</h2>
+    <div class="card">
+        <p>Add the names of workshops you have actually attended.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+    <div class="card">
+        <p>Name: Mahnoor Shahbaz Hashmi </p>
+        <p>Email:hashmimahnoor590@gmail.com</p>
+        <p>University: IST</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mahnoor Shahbaz Hashmi | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
